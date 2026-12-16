@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Trabalho_Algebra")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f21d3c9c16d0d5db9f90a8dc5bea493d95445926")]
 [assembly: System.Reflection.AssemblyProductAttribute("Trabalho_Algebra")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Trabalho_Algebra")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
