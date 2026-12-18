@@ -478,7 +478,7 @@
         while (a == true)
         {
             Console.Write(
-                "\n===================================\n   BEM VINDO AO ALGEBRA SOLUTION\n===================================\n\n"
+                "\n===================================\n   BEM VINDO AO ALGEBRA SOLUTION\n      Operações com matrizes\n===================================\n\n"
             );
 
             // verifica se o usuario digitou uuma das opcoes validas, caso contrario pede para digitar novamente
@@ -488,11 +488,10 @@
             bool verif_retor_op;
             do
             {
-                Console.Write(
-                    "QUE OPERACAO PRETENDE EXECUTAR NA MATRIZ?\n1 - Multiplicação por um escalar\n2 - Soma de matrizes\n3 - Multiplicação de matrizes\n4 - Transposta de uma matriz\n5 - Verificar se uma matriz é diagonal\n6 - Verificar se uma matriz é triangular superior \n7 - Inversa de uma matriz 2×2 \n8 - Determinante de uma matriz 3×3 por Laplace \n9 - Traço de uma matriz (Extra)\n10 - Verificar se uma matriz é simétrica (Extra)\n11 - Potência de uma matriz M^n (Extra)\n "
-                );
-                Console.WriteLine("\n0 - Sair");
-                Console.Write("DIGITE O NUMERO DA OPCAO: ");
+                Console.Write("QUE OPERACAO PRETENDE EXECUTAR NA MATRIZ?\n\n1 - Multiplicação por um escalar\n2 - Soma de matrizes\n3 - Multiplicação de matrizes\n4 - Transposta de uma matriz\n5 - Verificar se uma matriz é diagonal\n6 - Verificar se uma matriz é triangular superior \n7 - Inversa de uma matriz 2×2 \n8 - Determinante de uma matriz 3×3 por Laplace\n\n");
+                Console.Write("OPERAÇÕES ADICIONAIS\n\n9 - Traço de uma matriz (Extra)\n10 - Verificar se uma matriz é simétrica (Extra)\n11 - Potência de uma matriz M^n (Extra)\n\n");
+                Console.WriteLine("-------------\n0 - Sair\n-------------");
+                Console.Write("Selecione uma opção: ");
                 verif_retor_op = int.TryParse(Console.ReadLine(), out op);
                 Console.Clear();
                 if (verif_retor_op == false || op < 0 || op > 11)
